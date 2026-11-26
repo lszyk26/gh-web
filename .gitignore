@@ -46,6 +46,7 @@ backups/
 cache/
 data/
 env
+git_sync.json
 lost+found/
 node_modules/
 tmp/
